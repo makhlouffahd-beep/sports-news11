@@ -1,0 +1,6 @@
+{
+  "name": "مجمع أخبار الرياضة - Sports News Aggregator",
+  "description": "منصة وطنية وعالمية متقدمة لتجميع الأخبار الرياضية فورياً وتلقائياً من فيسبوك وتويتر ومواقع الويب مع ترجمة ذكية فورية إلى العربية ونظام تنبيهات push تفاعلي متطور.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
